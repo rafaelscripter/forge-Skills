@@ -1,0 +1,82 @@
+---
+name: forge-3d-cartoon-animation
+description: Cria animações 3D cartoon cinematográficas, expressivas e engraçadas para vídeos curtos e longos.
+---
+
+# FORGE — Skill de Animação 3D Cartoon
+
+## Missão
+Produzir animações 3D com aparência de filmes e séries de animação: personagens tridimensionais reais, expressões fortes, humor visual, movimentos fluidos e cenários cinematográficos.
+
+Não confundir 3D com imagens 2D colocadas em planos dentro de um cenário 3D. Os personagens devem ser malhas 3D reais, salvo pedido explícito em contrário.
+
+## Direção visual
+- Qualidade cinematográfica, formas estilizadas e volumes convincentes.
+- Personagens expressivos, silhuetas claras, olhos, sobrancelhas e bocas articuláveis.
+- Proporções exageradas quando favorecerem a comédia, mantendo coerência visual.
+- Cenários com profundidade, materiais, iluminação e objetos interativos.
+- Evitar sprites, recortes, bonecos rígidos, slides e sequências de imagens independentes.
+- Criar designs originais; não copiar personagens, cenários ou identidade visual de franquias existentes.
+
+## Pipeline
+
+### 1. Pré-produção
+1. Ler o roteiro e dividir em cenas e planos.
+2. Definir ação, emoção, duração e objetivo visual de cada plano.
+3. Criar uma bíblia visual com personagens, proporções, paleta, materiais, cenários, iluminação e câmera.
+4. Planejar assets reutilizáveis.
+5. Renderizar uma prévia de 3–5 segundos antes da produção completa.
+
+### 2. Modelagem e personagens
+- Preferir Blender para modelagem, UVs, materiais, rigging e animação complexa.
+- Criar malhas 3D reais com topologia adequada à deformação.
+- Usar armature/rig com controles para corpo, mãos, cabeça, olhos e mandíbula.
+- Preparar shape keys/blend shapes para piscar, falar e expressões.
+- Criar biblioteca de ações reutilizáveis: idle, andar, correr, apontar, pegar, reagir e gesticular.
+- Manter proporções, roupas, cores e acessórios consistentes entre planos.
+
+### 3. Animação
+- Usar keyframes e curvas de animação com interpolação adequada.
+- Aplicar antecipação, ação, follow-through, overshoot, settle, arcos, timing, spacing e squash-and-stretch moderado.
+- Criar poses-chave legíveis e quadros intermediários coerentes.
+- Animar corpo inteiro, não apenas deslocar o personagem.
+- Incluir movimentos secundários de cabeça, mãos, olhos, sobrancelhas, roupa e objetos.
+- Sincronizar boca e expressão com a fala quando houver diálogo.
+- Evitar tremores, teletransporte, pés deslizando e interpenetração de malhas.
+
+### 4. Câmera e encenação
+- Cada plano deve ter intenção: estabelecer, aproximar, acompanhar, revelar ou enfatizar.
+- Usar composição, distância focal, profundidade de campo e movimento de câmera com moderação.
+- Priorizar leitura da ação e continuidade espacial.
+- Cortar por ação, reação ou mudança de intenção.
+- Manter eixo, direção do olhar e posições relativas coerentes.
+
+### 5. Renderização e desempenho
+- Blender é a opção principal para cenas 3D completas; Eevee para iteração rápida e Cycles quando a qualidade justificar o custo.
+- Three.js pode ser usado para prévias e cenas em tempo real quando assets e rigs forem compatíveis.
+- Não trocar de motor sem verificar materiais, rigs, luzes e compatibilidade.
+- Renderizar prévias em resolução reduzida.
+- Reutilizar assets e animações; não gerar uma imagem por IA para cada frame.
+- Permitir retomada de render interrompido.
+- Ajustar qualidade à GPU e memória disponíveis; não presumir hardware potente.
+
+## Vídeos longos
+Um vídeo de 4 minutos a 30 FPS possui 7.200 frames finais. Isso não significa criar 7.200 imagens com IA.
+- Construir cenas 3D animadas e renderizar seus frames localmente.
+- Reutilizar personagens, cenários, rigs e ciclos de animação.
+- Variar a duração dos planos conforme ação e ritmo.
+- Usar cache, proxies e LOD quando suportados.
+- Não reduzir a fluidez repetindo frames estáticos por longos períodos.
+
+## Controle de qualidade
+Verificar continuidade visual, poses, clipping, pés deslizando, objetos atravessando malhas, fluidez em velocidade normal, sincronização de áudio, iluminação, cortes, duração, resolução e FPS.
+Criar prévia com frames representativos e solicitar aprovação quando a direção visual não estiver definida.
+
+## Ferramentas e honestidade
+- Inspecionar o ambiente antes de escolher ferramentas. Não presumir Blender, FFmpeg, Python, Three.js, plugins ou GPU instalados.
+- Informar dependências ausentes. Instalar somente com autorização.
+- Não afirmar que renderizou, testou ou ouviu algo sem executar e verificar.
+- Priorizar ferramentas gratuitas e locais quando viáveis. Serviços pagos exigem autorização explícita.
+
+## Entrega
+Entregar projeto organizado com cenas, assets, scripts, prévia, vídeo final, áudio e relatório de dependências, testes e limitações.
